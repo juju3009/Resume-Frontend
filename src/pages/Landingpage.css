@@ -1,0 +1,20 @@
+#bg1{
+    background-image: url(https://cdn.pixabay.com/photo/2024/07/15/12/27/ai-generated-8896730_1280.jpg);
+    height: 500px;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    color: rgb(0, 0, 0);
+}
+#bg2{
+    background-image: url(https://www.flexjobs.com/blog/wp-content/uploads/2023/02/13061142/30-of-the-Most-Common-Job-Interview-Questions-With-Example-Answers.jpg?w=1024);
+    height: 600px;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: bottom;
+   
+}
